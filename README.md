@@ -86,7 +86,3 @@ SNOOZE_MINUTES = 5
 - Configurable snooze duration at runtime
 - Repeating (daily/weekday) alarms
 - Cross-platform sound playback
-
-## License
-
-This project is licensed under the [MIT License](LICENSE). Update this section to match your chosen license.
